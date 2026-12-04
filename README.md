@@ -1,44 +1,47 @@
-
-# Sales Data Analysis with Python
-Sales data analysis using Python and Pandas, including revenue analysis, product performance, and data visualization.
+# Sales Data Analysis Using Python
 
 ## Project Overview
-This project analyzes sales transaction data using Python to understand product performance, revenue, and sales volume.
+This project focuses on analyzing sales transaction data using Python and Pandas. The goal is to understand product performance, revenue contribution, and daily sales trends through data analysis and visualization.
 
-## Dataset
-The dataset contains 5 sales transactions involving 3 products:
-- Mouse
-- Keyboard
-- Monitor
-
-The dataset includes transaction dates, product names, quantities, and unit prices.
-
-## Tools
+## Tools & Technologies
 - Python
 - Pandas
 - Matplotlib
 - Google Colab
 
-## Analysis
-- Total revenue by product
-- Total units sold by product
-- Average transaction value
-- Number of transactions per product
-- Sales summary
+## Dataset
+The dataset contains 15 simulated sales transactions with the following columns:
+- `tanggal`: Transaction date
+- `produk`: Product name
+- `jumlah`: Quantity sold
+- `harga`: Unit selling price
+- `total`: Total transaction value
+
+## Project Workflow
+1. Data loading and exploration
+2. Data cleaning simulation:
+   - Handling missing values
+   - Removing duplicate records
+   - Standardizing product names
+3. Revenue calculation
+4. Product performance analysis
+5. Daily revenue trend analysis
+6. Data visualization
+7. Business insights and recommendations
 
 ## Key Findings
-- Mouse has the highest sales volume, with 5 units sold.
-- Monitor generates the highest revenue, totaling Rp1,500,000.
-- Keyboard generates Rp750,000 in revenue.
-- Mouse generates Rp500,000 in revenue.
+- Monitor generated the highest revenue contribution due to its higher selling price.
+- Mouse had the highest quantity sold.
+- Daily revenue fluctuated throughout the observed period without a consistent trend.
 
-## Recommendations
-- Increase Mouse sales through promotional campaigns.
-- Offer Mouse and Keyboard bundle packages.
-- Maintain Monitor sales performance.
-- Evaluate promotions using future sales data.
+## Business Recommendations
+- Maintain Monitor inventory availability.
+- Continue promoting Mouse to maintain sales volume.
+- Consider bundling Mouse and Keyboard.
+- Monitor sales over a longer period to identify reliable trends.
 
-## Conclusion
-The analysis shows that sales volume and revenue provide different perspectives on product performance. Analyzing both metrics helps identify products that sell frequently and products that contribute the most revenue.
+## Project Files
+- `Sales_Data_Analysis_Python.ipynb`: Complete Python analysis and visualizations.
 
-:::
+## Author
+Created as a beginner data analysis portfolio project using Python and Pandas.
